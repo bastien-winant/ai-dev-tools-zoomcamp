@@ -1,2 +1,2 @@
 # ai-dev-tools-zoomcamp
-AI Dev Tools Zoomcamp 2025
+AI Dev Tools Zoomcamp 2026
